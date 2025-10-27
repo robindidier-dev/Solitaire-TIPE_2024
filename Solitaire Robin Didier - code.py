@@ -3,6 +3,11 @@
 #   PEG SOLITAIRE - TIPE  #
 ###########################
 
+# La première partie du code (jusque ligne 350) implémente une interface interactive et jouable manuellement avec Tkinter.
+# La suite se concentre sur le coeur du TIPE (test de Klein ligne 422, fonctions Pagoda ligne 457) suivi du backtracking.
+
+
+
 #######################################################################################################################################
 # Bibliothèques 
 
@@ -643,6 +648,7 @@ nombre_noeuds_label.pack(side="left")
 can.bind("<Button-1>", peg_solitaire)
 dessiner(plateau)
 win.mainloop()
+
 
 
 
