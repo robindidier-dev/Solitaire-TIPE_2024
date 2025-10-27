@@ -6,7 +6,7 @@ Ce dépôt présente les travaux menés dans le cadre d'un TIPE (Travaux d'Initi
 
 L'objectif principal est de déterminer **dans quelle mesure les outils de la théorie mathématique du *Solitaire* permettent d'optimiser informatiquement la recherche d'une solution pour un plateau donné, et sinon de réfuter sa solubilité.**
 
-**Ce README est une synthèse**. Les transparents, commentaires avec les résultats et code Python sont disponibles dans ce dépôt. 
+**Ce README est une synthèse**. Un document PDF complet et le code Python sont disponibles dans ce dépôt. 
 
 ### 1.1. Invariants Algébriques
 
